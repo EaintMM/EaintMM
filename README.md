@@ -12,23 +12,42 @@ I enjoy working across the data lifecycle — from data preparation and explorat
 
 ## 🛠️ Skills
 
-**Data Analytics:** Python · Pandas · NumPy · SQL · Excel · Statistical Analysis · EDA · Diagnostic Analytics
+**Data Analytics:** Python · Pandas · NumPy · SQL · Excel · Statistical Analysis · Exploratory Data Analysis · Diagnostic Analytics
 
-**Visualization & BI:** Power BI · Tableau · Plotly · Matplotlib · Seaborn · Streamlit
+**Machine Learning:** Scikit-learn · Supervised Learning · Unsupervised Learning · Regression · Classification · Clustering · Decision Trees · Random Forests · KNN · SVM · Naive Bayes · Ensemble Learning · Model Evaluation · Cross-Validation · Feature Engineering · Data Preprocessing · PCA · XGBoost · LightGBM · CatBoost
 
-**Databases:** MySQL · PostgreSQL · Microsoft Azure Data Studio
+**Deep Learning:** Neural Networks · Perceptrons · PyTorch (Foundational)
 
-**Programming & Tools:** Python · Java · JavaScript · PHP · REST APIs · Git · GitHub · Jupyter Notebook · Google Colab
+**Data Visualization & BI:** Tableau · Power BI · Google Data Studio / Looker Studio · Plotly · Matplotlib · Seaborn · Streamlit
+
+**Databases:** PostgreSQL · MySQL · Supabase · Microsoft Azure Data Studio
+
+**Programming & Tools:** Java · JavaScript · PHP · REST APIs · Git · GitHub · Jupyter Notebook · Google Colab
 
 ---
 
 ## 📊 Featured Projects
 
+### 📉 Telecom Churn Retention
+
+**Python · Pandas · Scikit-learn · XGBoost · SHAP · Machine Learning**
+
+A predictive customer retention proof of concept using a 100,000-record telecom dataset. Combines machine learning, model explainability, customer segmentation, and financial scenario analysis to explore data-driven retention strategies.
+
+- Developed and evaluated classification models to identify customers at risk of churn.
+- Applied SHAP to explain model predictions and identify customer-level churn risk factors.
+- Segmented customers by churn risk and customer value to support targeted retention strategies.
+- Built financial scenario models to evaluate potential campaign costs, returns, and implementation considerations.
+
+[View Repository →](https://github.com/EaintMM/telecom-churn-retention)
+
+---
+
 ### 💻 My Computer Analytics
 
 **Python · Pandas · NumPy · PostgreSQL · Supabase · SQL · Google Data Studio**
 
-An end-to-end business analytics platform developed for a real multi-branch computer retail and service business. The project transforms operational data into centralized business metrics and interactive management dashboards.
+An end-to-end business analytics platform developed for a real multi-branch computer retail and service business. Transforms operational data into centralized business metrics and interactive management dashboards.
 
 - Built a Python-based ETL workflow for data preparation, transformation, validation, and loading.
 - Designed a relational database covering products, suppliers, branches, purchases, sales, and inventory.
@@ -36,31 +55,55 @@ An end-to-end business analytics platform developed for a real multi-branch comp
 - Built interactive dashboards for executive performance, inventory, product, and sales analysis.
 - Created a synthetic-data version for public demonstration while protecting confidential business information.
 
-**[View Repository →](https://github.com/EaintMM/MyComputerAnalytics)** · **[Live Dashboard →](https://datastudio.google.com/reporting/502615e6-9bfd-4b60-87e2-1b3b6ae9519c)**
+[View Repository →](https://github.com/EaintMM/MyComputerAnalytics) · [Live Dashboard →](https://datastudio.google.com/reporting/502615e6-9bfd-4b60-87e2-1b3b6ae9519c)
 
 ---
 
-### 📉 Customer Churn Analysis
+### 🇹🇭 Thailand Tourism Value Analytics
 
-**Python · Pandas · NumPy · Matplotlib · Seaborn · EDA · Diagnostic Analytics**
+**Tableau · Data Visualization · Exploratory Data Analysis · Tourism Analytics**
 
-An end-to-end exploratory and diagnostic analysis of telecom customer churn, investigating how contract type, payment method, tenure, internet service, and subscribed services relate to customer attrition.
+An interactive three-dashboard Tableau case study investigating Thailand's 2024–2025 tourism volume-versus-value paradox, where visitor records increased while tourism revenue declined. Developed to support data-driven provincial tourism planning in the context of TAT's 2027 Value Over Volume strategy.
 
-The analysis progresses from individual churn factors to high-risk customer segments and actionable retention recommendations.
+- Analyzed national and provincial tourism performance, including visitor volume, revenue, occupancy, and spending per visitor.
+- Examined relationships between rainfall, visitor composition, and monthly tourism seasonality.
+- Compared six Andaman Coast provinces to identify differences between established tourism hubs and emerging destinations.
+- Identified revenue concentration and contrasting provincial demand patterns to inform differentiated tourism strategies.
 
-[View Project →](https://github.com/EaintMM/Customer-Churn-Analysis)
+[View Repository →](https://github.com/EaintMM/thailand-tourism-value-analytics) · [Explore Interactive Dashboards →](https://public.tableau.com/views/ThailandProvincialTourismIntelligence/Dashboard1-ExecutiveScorecard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+---
+
+### 🏦 Home Credit Default Risk Prediction
+
+**Python · Pandas · Scikit-learn · LightGBM · XGBoost · CatBoost · Ensemble Learning**
+
+A machine learning project focused on predicting loan applicants' repayment difficulties using financial and demographic data. Explores feature engineering, model evaluation, and ensemble learning for credit risk classification.
+
+- Conducted exploratory data analysis to investigate class imbalance, missing values, and data anomalies.
+- Engineered financial ratios, feature interactions, and indicators for missing or anomalous values.
+- Built preprocessing and modeling pipelines with stratified five-fold cross-validation.
+- Developed a rank-based ensemble of LightGBM, XGBoost, and CatBoost, achieving an out-of-fold ROC-AUC of 0.7623.
+
+[View Repository →](https://github.com/EaintMM/Home-Credit-Default-Risk-Prediction)
 
 ---
 
 ### 🎓 Screen Time vs. Academic Performance
 
-**Python · Pandas · Statistics · scikit-learn · Streamlit · Plotly**
+**Python · Pandas · Statistics · Scikit-learn · Streamlit · Plotly**
 
-An end-to-end analytics project investigating the relationship between students' screen-use patterns and academic performance using primary survey data.
+An analytics and machine learning project investigating relationships between students' digital habits and academic performance using primary survey data.
 
-Includes data collection, data cleaning, exploratory analysis, statistical analysis, predictive modeling, and an interactive Streamlit dashboard.
+- Collected and prepared survey data, including cleaning and transformation of screen time, sleep, and study habit variables.
+- Conducted exploratory and statistical analysis to investigate relationships between digital habits and academic outcomes.
+- Developed a Decision Tree classifier to explore patterns associated with high academic performance.
+- Built an interactive Streamlit dashboard to present findings and support data exploration.
 
-[View Project →](https://github.com/EaintMM/Screentime-vs-GPA) · [Live Dashboard →](https://screentime-vs-gpagit-bqedtmztprmkcpgcj6dcxc.streamlit.app)
+[View Repository →](https://github.com/EaintMM/Screentime-vs-GPA) · [Live Dashboard →](https://screentime-vs-gpagit-bqedtmztprmkcpgcj6dcxc.streamlit.app)
+
+---
+
 
 ## 🤖 Additional Projects
 
@@ -96,9 +139,14 @@ Developed a virtual clothes try-on application using Python, with a Tkinter-base
 ## 💼 Experience
 
 ### Software Developer — ONOW Enable
-**2022 – 2026 · Remote**
+**September 2022 – April 2026 · Remote**
 
-Developed and maintained AI-powered chatbot solutions across multiple messaging platforms, integrating APIs and external services and translating client requirements into production-ready features. Worked with user interaction patterns and production data to troubleshoot issues and support improvements, alongside functional and pre-release testing.
+Developed and maintained AI-powered chatbot solutions across approximately 10 client accounts on platforms including Messenger, Telegram, WhatsApp, and LINE.
+
+- Built and maintained chatbot features, integrating REST APIs and external services.
+- Translated client requirements into production-ready features and workflows.
+- Investigated production issues using database queries and user interaction data to support troubleshooting and product improvements.
+- Conducted functional testing, pre-release checks, and ongoing production monitoring.
 
 ---
 
@@ -114,9 +162,10 @@ Bangkok, Thailand · 2023–Present
 
 ## 🌱 Currently
 
-- Developing practical **Power BI & Business Intelligence** skills
-- Preparing for the **Microsoft Power BI Data Analyst (PL-300)** certification
-- Looking for **remote part-time / contract opportunities in Data Analytics, BI, and related roles**
+- Deepening my skills in **Data Analytics, Data Science, and Machine Learning** through practical projects.
+- Exploring predictive modeling, model explainability, and real-world applications of AI.
+- Developing my portfolio through end-to-end data projects, from data preparation to analysis and modeling.
+- Looking for **remote part-time opportunities and internships** in Data Analytics, Business Intelligence, and Data Science.
 
 ---
 
