@@ -1,12 +1,12 @@
 # Hi, I'm Eaint 👋
 
-### Data Analytics | Data Science | Business Intelligence
+### Data Analytics | Data Science | Machine Learning
 
 I'm a Computer and Data Science student based in Bangkok, Thailand, currently pursuing a double-degree program with **Siam University and La Trobe University**.
 
-My background is in software development, with 3.5 years of professional experience building and maintaining chatbot solutions. I'm now focusing on **Data Analytics and Business Intelligence**, combining my programming background with Python, SQL, statistics, and data visualization.
+With a background in software development, I bring 3.5 years of professional experience building and maintaining software solutions. I'm now expanding my focus into **data analytics, machine learning, and data science**.
 
-I'm particularly interested in **turning data into actionable business insights** and using data to support better decisions.
+I enjoy working across the data lifecycle — from data preparation and exploratory analysis to predictive modeling and visualization — with a particular interest in solving real-world problems and turning data into meaningful insights.
 
 ---
 
